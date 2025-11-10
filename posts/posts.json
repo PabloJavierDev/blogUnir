@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "react.html",
+    "title": "React: Componentes y Estado",
+    "date": "2025-10-01",
+    "description": "Qué es React, su modelo de componentes, ejemplo y consejos.",
+    "image": "assets/img/react-cover.svg",
+    "imageAlt": "Gráfico estilizado con el logo atómico de React"
+  },
+  {
+    "slug": "vue.html",
+    "title": "Vue: Reactividad Sencilla",
+    "date": "2025-10-02",
+    "description": "Introducción a Vue, Composition API, routing y estado global.",
+    "image": "assets/img/vue-cover.svg",
+    "imageAlt": "Gráfico en V estilizado inspirado en Vue"
+  },
+  {
+    "slug": "svelte.html",
+    "title": "Svelte: Menos Framework, Más JS",
+    "date": "2025-10-03",
+    "description": "Cómo Svelte compila a JS eficiente y cuándo elegirlo.",
+    "image": "assets/img/svelte-cover.svg",
+    "imageAlt": "Curva estilizada representando la eficiencia de Svelte"
+  },
+  {
+    "slug": "juego-snake.html",
+    "title": "Extra: Juego Snake (Canvas)",
+    "date": "2025-10-04",
+    "description": "Clásico Snake embebido con canvas y récord local.",
+    "image": "assets/img/snake-cover.png",
+    "imageAlt": "Miniatura del juego Snake"
+  },
+  {
+    "slug": "juego-flappy.html",
+    "title": "Extra: Juego Flappy Bird (Canvas)",
+    "date": "2025-10-05",
+    "description": "Salta y supera huecos entre tubos. Puntuación y récord local.",
+    "image": "assets/img/flappy-cover.svg",
+    "imageAlt": "Miniatura del juego Flappy Bird"
+  },
+  {
+    "slug": "juego-2048.html",
+    "title": "Extra: Juego 2048 (DOM)",
+    "date": "2025-10-06",
+    "description": "Fusiona fichas iguales hasta llegar a 2048. Puntuación y récord local.",
+    "image": "assets/img/2048-cover.svg",
+    "imageAlt": "Miniatura del juego 2048"
+  }
+]

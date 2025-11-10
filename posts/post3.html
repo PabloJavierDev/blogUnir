@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Informático de Pueblo — Un toque de JavaScript</title>
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main class="container">
+      <article class="post">
+        <h1>Tercer post: Un toque de JavaScript</h1>
+        <p class="meta">Publicado el 03/10/2025</p>
+        <p>
+          Usamos un script mínimo para actualizar el año del pie de página automáticamente.
+        </p>
+        <pre><code>// assets/script.js
+document.getElementById('year').textContent = new Date().getFullYear();
+        </code></pre>
+        <p>
+          Esto demuestra cómo incluir JavaScript sin complicar el proyecto.
+        </p>
+      </article>
+      <p><a class="back" href="../index.html">← Volver al inicio</a></p>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="../assets/header-rain.js"></script>
+    <script src="../assets/partials.js"></script>
+    <script src="../assets/script.js"></script>
+  </body>
+  </html>

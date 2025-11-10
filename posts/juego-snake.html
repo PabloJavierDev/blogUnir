@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Informático de Pueblo — Juego: Snake</title>
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main class="container">
+      <article class="post">
+        <h1>Snake (Canvas)</h1>
+        <p class="meta">Usa ← ↑ → ↓ o WASD. Pulsa R para reiniciar.</p>
+
+        <div class="game-wrap">
+          <div class="scoreboard">Puntuación: <span id="score" class="score">0</span> · Récord: <span id="best" class="score">0</span></div>
+          <canvas id="game" class="game" width="480" height="360" aria-label="Juego Snake"></canvas>
+          <button id="reset" class="btn" type="button">Reiniciar (R)</button>
+        </div>
+
+        <p>
+          El objetivo es comer comida (■) para crecer. Evita chocar con las paredes o contigo mismo.
+        </p>
+      </article>
+      <p><a class="back" href="../index.html">← Volver al inicio</a></p>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="../assets/header-rain.js"></script>
+    <script src="../assets/partials.js"></script>
+    <script src="../assets/script.js"></script>
+    <script src="../assets/snake.js"></script>
+  </body>
+  </html>

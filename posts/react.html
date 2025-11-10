@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Informático de Pueblo — React: Componentes y Estado</title>
+    <meta name="description" content="Qué es React, cómo funciona su modelo de componentes y estado, ejemplo práctico y consejos de uso." />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main class="container">
+      <article class="post">
+        <h1>React: Componentes y Estado</h1>
+        <p class="meta">Publicado el 01/10/2025 · ~6 min de lectura</p>
+
+        <figure class="post-figure">
+          <img src="../assets/img/react-cover.svg" alt="Ilustración estilizada inspirada en React" loading="lazy" width="1200" height="500" />
+          <figcaption>React popularizó el enfoque de UI declarativa basada en componentes.</figcaption>
+        </figure>
+
+        <h2>¿Qué es React?</h2>
+        <p>
+          React es una librería de JavaScript para construir interfaces de usuario basadas en componentes. Cada
+          componente describe cómo debería verse la UI para un estado concreto; cuando los datos cambian, React
+          vuelve a renderizar de forma eficiente gracias a su reconciliación.
+        </p>
+
+        <h2>Componente funcional básico</h2>
+        <pre><code>// Contador con estado en React
+import { useState } from 'react';
+
+export default function Counter() {
+  const [count, setCount] = useState(0);
+  return (
+    &lt;div&gt;
+      &lt;p&gt;Has hecho clic {count} veces&lt;/p&gt;
+      &lt;button onClick={() =&gt; setCount(count + 1)}&gt;Sumar&lt;/button&gt;
+    &lt;/div&gt;
+  );
+}
+        </code></pre>
+
+        <h2>Estado, props y composición</h2>
+        <p>
+          Los componentes se comunican mediante <em>props</em> (datos que bajan) y manejan su propio <em>estado</em> interno
+          cuando necesitan recordar información entre renders. La composición de componentes pequeños es la clave
+          para mantener el código legible.
+        </p>
+
+        <h2>Routing y ecosistema</h2>
+        <p>
+          Para routing se suele usar React Router o frameworks como Next.js (que añade enrutado por archivos, SSR e ISR).
+          Para estado global, soluciones populares incluyen Redux Toolkit, Zustand o Jotai.
+        </p>
+
+        <h2>Cuándo usar React</h2>
+        <ul>
+          <li>Aplicaciones con UI dinámica y mucha interacción.</li>
+          <li>Necesidad de un ecosistema maduro y gran comunidad.</li>
+          <li>Compatibilidad con SSR/SSG a través de Next.js.</li>
+        </ul>
+
+        <h2>Pros y contras</h2>
+        <ul>
+          <li><strong>Pros:</strong> mentalidad declarativa, enorme ecosistema, rendimiento sólido.</li>
+          <li><strong>Contras:</strong> muchas decisiones de tooling, curva de aprendizaje del ecosistema.</li>
+        </ul>
+      </article>
+      <p><a class="back" href="../index.html">← Volver al inicio</a></p>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="../assets/header-rain.js"></script>
+    <script src="../assets/partials.js"></script>
+    <script src="../assets/script.js"></script>
+  </body>
+  </html>
+

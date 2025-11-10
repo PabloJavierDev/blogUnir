@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Informático de Pueblo — Vue: Reactividad Sencilla</title>
+    <meta name="description" content="Introducción a Vue: su sistema de reactividad, componentes y herramientas como Vue Router y Pinia." />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main class="container">
+      <article class="post">
+        <h1>Vue: Reactividad Sencilla</h1>
+        <p class="meta">Publicado el 02/10/2025 · ~6–7 min de lectura</p>
+
+        <figure class="post-figure">
+          <img src="../assets/img/vue-cover.svg" alt="Ilustración estilizada inspirada en Vue" loading="lazy" width="1200" height="500" />
+          <figcaption>Vue combina una API clara con reactividad granular.</figcaption>
+        </figure>
+
+        <h2>¿Por qué Vue?</h2>
+        <p>
+          Vue es un framework progresivo: puedes adoptarlo poco a poco, desde una etiqueta &lt;script&gt; en una página
+          hasta una SPA completa. Su sistema de reactividad hace que la UI re-renderice solo lo necesario.
+        </p>
+
+        <h2>Componente con Composition API</h2>
+        <pre><code>&lt;script setup&gt;
+import { ref } from 'vue';
+const count = ref(0);
+function inc() { count.value++; }
+&lt;/script&gt;
+
+&lt;template&gt;
+  &lt;div&gt;
+    &lt;p&gt;Clicks: {{ count }}&lt;/p&gt;
+    &lt;button @click="inc"&gt;Sumar&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/template&gt;
+        </code></pre>
+
+        <h2>Herramientas clave</h2>
+        <ul>
+          <li><strong>Vue Router:</strong> enrutado basado en componentes.</li>
+          <li><strong>Pinia:</strong> manejo de estado global sencillo y tipable.</li>
+          <li><strong>Vite:</strong> bundling y dev server ultrarrápido (config por defecto excelente para Vue).</li>
+        </ul>
+
+        <h2>Cuándo elegir Vue</h2>
+        <ul>
+          <li>Equipos que valoran DX simple y curva de aprendizaje suave.</li>
+          <li>Aplicaciones que se benefician de reactividad granular y SFCs.</li>
+        </ul>
+
+        <h2>Pros y contras</h2>
+        <ul>
+          <li><strong>Pros:</strong> curva amigable, SFC ergonómicos, tooling moderno con Vite.</li>
+          <li><strong>Contras:</strong> ecosistema algo menor que React en cantidad de librerías.</li>
+        </ul>
+      </article>
+      <p><a class="back" href="../index.html">← Volver al inicio</a></p>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="../assets/header-rain.js"></script>
+    <script src="../assets/partials.js"></script>
+    <script src="../assets/script.js"></script>
+  </body>
+  </html>
+

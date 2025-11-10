@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Informático de Pueblo — Juego: 2048</title>
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main class="container">
+      <article class="post">
+        <h1>2048 (DOM)</h1>
+        <p class="meta">Usa ← ↑ → ↓ o WASD · R para reiniciar</p>
+
+        <div class="game-wrap">
+          <div class="scoreboard">Puntuación: <span id="score" class="score">0</span> · Récord: <span id="best" class="score">0</span></div>
+          <div id="board-2048" class="board-2048" aria-label="Tablero 2048" role="application"></div>
+          <button id="reset" class="btn" type="button">Reiniciar (R)</button>
+        </div>
+
+        <p>Combina fichas iguales para sumar puntos. Si no quedan movimientos posibles, la partida termina.</p>
+      </article>
+      <p><a class="back" href="../index.html">← Volver al inicio</a></p>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="../assets/header-rain.js"></script>
+    <script src="../assets/partials.js"></script>
+    <script src="../assets/script.js"></script>
+    <script src="../assets/game2048.js"></script>
+  </body>
+  </html>
+

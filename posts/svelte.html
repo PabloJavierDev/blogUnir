@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Informático de Pueblo — Svelte: Menos Framework, Más JS</title>
+    <meta name="description" content="Cómo Svelte compila componentes a JS eficiente, ejemplo práctico y casos de uso." />
+    <link rel="stylesheet" href="../assets/styles.css" />
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main class="container">
+      <article class="post">
+        <h1>Svelte: Menos Framework, Más JS</h1>
+        <p class="meta">Publicado el 03/10/2025 · ~5–6 min de lectura</p>
+
+        <figure class="post-figure">
+          <img src="../assets/img/svelte-cover.svg" alt="Ilustración estilizada inspirada en Svelte" loading="lazy" width="1200" height="500" />
+          <figcaption>Svelte transpila tus componentes a código imperativo eficiente.</figcaption>
+        </figure>
+
+        <h2>¿Qué propone Svelte?</h2>
+        <p>
+          A diferencia de frameworks que hacen gran parte del trabajo en tiempo de ejecución, Svelte mueve complejidad
+          al momento de compilación. El resultado: paquetes pequeños y actualizaciones del DOM muy eficientes.
+        </p>
+
+        <h2>Componente básico</h2>
+        <pre><code>&lt;script&gt;
+  let count = 0;
+  const inc = () =&gt; count++;
+&lt;/script&gt;
+
+&lt;main&gt;
+  &lt;p&gt;Clicks: {count}&lt;/p&gt;
+  &lt;button on:click={inc}&gt;Sumar&lt;/button&gt;
+&lt;/main&gt;
+        </code></pre>
+
+        <h2>Cuándo usarlo</h2>
+        <ul>
+          <li>Apps y widgets donde el tamaño del bundle importe mucho.</li>
+          <li>Proyectos que priorizan simplicidad sintáctica sobre APIs extensas.</li>
+        </ul>
+
+        <h2>Pros y contras</h2>
+        <ul>
+          <li><strong>Pros:</strong> rendimiento, sintaxis directa, menos boilerplate.</li>
+          <li><strong>Contras:</strong> ecosistema más pequeño, tooling específico (SvelteKit recomendado).</li>
+        </ul>
+      </article>
+      <p><a class="back" href="../index.html">← Volver al inicio</a></p>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <script src="../assets/header-rain.js"></script>
+    <script src="../assets/partials.js"></script>
+    <script src="../assets/script.js"></script>
+  </body>
+  </html>
+
